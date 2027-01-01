@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preguntas del SUS Reynosa</title>
+<meta name="claude:search" content="Guía de preguntas frecuentes sobre el Servicio Universal de Salud para el personal del Hospital General Reynosa. Se busca una duda o se elige un tema (urgencias, consultas, recetas, estudios, credencial) y se obtiene la respuesta, una frase para decirle al usuario y la fuente oficial. Encabezado guinda, temas con iconos y lista desplegable. También: FAQ, orientador, manual de ventanilla.">
+<meta name="description" content="Respuestas para orientar a los usuarios sobre el Servicio Universal de Salud. Hospital General Reynosa.">
+<meta property="og:title" content="Preguntas sobre el Servicio Universal de Salud">
+<meta property="og:description" content="Respuestas para orientar a los usuarios. Hospital General Reynosa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#160b0f);--ink:light-dark(#21161a,#f4ebe9);--soft:light-dark(#5d4f53,#c5b3b3);--line:light-dark(#dccfd0,#4a2f38);--guinda:light-dark(#691c32,#4d1224);--tema:light-dark(#691c32,#f0a9bb);--oro:#d9b67c;--oroT:light-dark(#7b5a1f,#dfbf8a);--verde:light-dark(#13322b,#0e2722);--frase:light-dark(#f4ece0,#2b1d1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,52px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+h1,h2,p{margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--guinda);color:#fff}
+.top .in{display:grid;gap:26px}
+.top small{display:block;font-size:14px;color:#f0d9dd;margin-bottom:12px}
+.top h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;font-weight:800;text-wrap:balance}
+.top p{margin-top:14px;max-width:46ch;color:#f7e9eb}
+.busca{position:relative;margin-top:20px;max-width:540px}
+.busca svg{position:absolute;left:14px;top:14px;width:24px;height:24px;color:#691c32}
+.busca input{width:100%;height:52px;padding:0 14px 0 48px;border:0;border-radius:6px;background:#fff;color:#21161a}
+.busca input::placeholder{color:#6e5d62}
+#temas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-content:center}
+#temas button{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:10px;min-height:94px;padding:12px;border:0;border-radius:6px;background:#7f2b43;color:#fff;text-align:left;font-weight:600;font-size:14px;line-height:1.2}
+#temas svg{width:30px;height:30px;color:var(--oro)}
+#temas button:hover{background:#923953}
+#temas [aria-pressed=true]{background:var(--oro);color:#2a0d16}
+#temas [aria-pressed=true] svg{color:#691c32}
+@media(min-width:900px){.top .in{grid-template-columns:1fr 1fr;gap:56px}#temas button{min-height:112px;font-size:16px;padding:16px}#temas svg{width:36px;height:36px}}
+</style>
+<header class="top band"><div class="in">
+  <div>
+    <small>Hospital General Reynosa “Dr. José María Cantú Garza”</small>
+    <h1>Preguntas sobre el Servicio Universal de Salud</h1>
+    <p>Busque la duda o elija un tema. Cada respuesta incluye qué decirle al usuario.</p>
+    <div class="busca">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="q" type="search" placeholder="Ej.: receta, pagaré, tomografía" aria-label="Buscar una pregunta" autocomplete="off">
+    </div>
+  </div>
+  <div id="temas" role="group" aria-label="Temas"></div>
+</div></header>
+
+<style>
+.etapas{background:var(--verde);color:#fff;padding-block:22px}
+.etapas ol{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.etapas li{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:start;align-content:start}
+.etapas b{font-size:20px;line-height:1.15;white-space:nowrap;font-weight:800;color:var(--oro)}
+.etapas span{font-size:15px;line-height:1.4}
+.etapas i{display:block;font-style:normal;font-weight:700;font-size:14px;color:var(--oro)}
+@media(min-width:760px){.etapas ol{grid-template-columns:1.25fr 1fr 1fr;gap:32px}.etapas li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="etapas band" aria-label="Etapas"><div class="in"><ol>
+  <li><b>1 de enero</b><span>Urgencias, embarazo de alto riesgo, Código Infarto, Código Cerebro, vacunación y continuidad de tratamientos<i data-d="2027-1-1"></i></span></li>
+  <li><b>4 de enero</b><span>Consultorios del SUS. En Reynosa: UMF 33 y UMF 40<i data-d="2027-1-4"></i></span></li>
+  <li><b>1 de julio</b><span>Laboratorio, tomografía, resonancia, ultrasonido y radioterapia<i data-d="2027-7-1"></i></span></li>
+</ol></div></section>
+
+<style>
+.cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:10px}
+.cab h2{font-size:clamp(24px,3vw,34px);line-height:1.1;font-weight:800;color:var(--tema)}
+.cab button{border:0;background:none;padding:10px 0;min-height:44px;font-weight:600;color:var(--tema);text-decoration:underline;text-underline-offset:4px}
+details{border-top:1px solid var(--line)}
+#lista{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:1fr 24px;gap:14px;align-items:center;padding:15px 0;min-height:56px;cursor:pointer;list-style:none;font-weight:600;font-size:17px;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary svg{width:24px;height:24px;color:var(--tema);transition:transform .15s}
+[open]>summary svg{transform:rotate(180deg)}
+.r{display:grid;gap:14px;padding:0 0 24px}
+.r>div:first-child{max-width:68ch}
+.r p+p{margin-top:8px}
+.r strong{font-weight:700}
+.dig{background:var(--frase);padding:16px 18px;border-radius:6px;align-self:start}
+.dig b{display:block;font-size:14px;color:var(--oroT);margin-bottom:4px}
+.pie{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--soft)}
+.pie button{min-height:44px;padding:0 16px;border:1px solid var(--tema);border-radius:6px;background:none;color:var(--tema);font-weight:600}
+.sello{display:inline-block;margin-bottom:8px;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:700;background:var(--oro);color:#2a0d16}
+.vacio{padding:26px 0;max-width:60ch}
+@media(min-width:860px){.r{grid-template-columns:1.5fr 1fr;gap:16px 44px}.pie{grid-column:1/-1}}
+</style>
+<main class="band"><div class="in">
+  <div class="cab"><h2 id="tit" aria-live="polite"></h2><button id="todas" type="button"></button></div>
+  <div id="lista"></div>
+</div></main>
+
+<style>
+.fin{background:var(--guinda);color:#fff}
+.fin .in{display:grid;gap:28px}
+.fin h2{font-size:22px;line-height:1.2;margin-bottom:10px}
+.fin a{color:#fff;text-underline-offset:3px}
+.fin ul{margin:0;padding:0;list-style:none}
+.fin li{padding:7px 0}
+.tel{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center}
+.tel b{font-size:40px;line-height:1;font-weight:800;color:var(--oro)}
+.nota{font-size:14px;color:#f0d9dd;max-width:90ch}
+@media(min-width:760px){.fin .in{grid-template-columns:1fr 1fr;gap:32px 56px}.nota{grid-column:1/-1}}
+</style>
+<footer class="fin band"><div class="in">
+  <div><h2>Teléfonos</h2><div class="tel"><b>911</b><span>Emergencias</span><b>079</b><span>Reportar que un hospital negó la atención de urgencia por la afiliación</span></div></div>
+  <div><h2>Fuentes oficiales</h2><ul>
+    <li><a href="https://dof.gob.mx/nota_detalle.php?codigo=5785257&fecha=17/04/2026">Decreto que crea el SUS, DOF 17/04/2026</a></li>
+    <li><a href="https://dof.gob.mx/nota_detalle.php?codigo=5807501&fecha=11/12/2026">Lineamientos de acceso y operación, DOF 11/12/2026</a></li>
+    <li><a href="https://www.sus.gob.mx">sus.gob.mx: hospitales y consultorios</a></li>
+    <li><a href="https://dondemevacuno.salud.gob.mx">dondemevacuno.salud.gob.mx: vacunas</a></li>
+  </ul></div>
+  <p class="nota">Material de orientación para el personal, con información al 31 de diciembre de 2026. Resume las fuentes y no sustituye el texto del Diario Oficial. Si una duda no está aquí, consulte a su jefatura antes de responder.</p>
+</div></footer>
+
+<script>
+{
+const T=[
+['urg','Urgencias','<path d="M3 12h4l2.5-6 4 12 2.5-6h5"/>'],
+['con','Consultas','<path d="M5 3v6a4.500 4.500 0 0 0 9 0V3M9.500 13.500V16a5 5 0 0 0 10 0v-2"/><circle cx="19.500" cy="12" r="2"/>'],
+['rec','Recetas','<rect x="2.500" y="8.300" width="19" height="7.400" rx="3.700" transform="rotate(-45 12 12)"/><path d="m9.400 9.400 5.200 5.200"/>'],
+['est','Estudios','<path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"/><circle cx="12" cy="12" r="4"/>'],
+['tra','Tratamientos','<path d="M20 12a8 8 0 1 1-2.500-5.800M20 3v4h-4M12 8v4l3 2"/>'],
+['vac','Vacunas','<path d="m17 3 4 4M19 5l-3.500 3.500M12 5.500l6.500 6.500-7.500 7.500H4.500V13zM4.500 19.500 2.500 21.500M10 10.500l3 3"/>'],
+['cre','Credencial','<rect x="2.500" y="5" width="19" height="14" rx="2"/><circle cx="8" cy="10.500" r="2"/><path d="M5 16c.6-2.400 5.400-2.400 6 0M14 10h4.500M14 14h4.500"/>'],
+['der','Dudas generales','<path d="M4 4.500h16V16h-9l-5 4v-4H4zM8 8.500h8M8 12h5"/>'],
+['per','Para el personal','<circle cx="12" cy="7.500" r="4"/><path d="M4 21c0-6.500 16-6.500 16 0"/>']];
+const L='Lineamientos, ',D='Decreto, ',C='Conferencia de Presidencia y Secretaría de Salud, 30/12/2026';
+// [tema, pregunta, respuesta, frase para el usuario, fuente, sello, palabras extra]
+const P=[
+['urg','¿Atienden mi urgencia si tengo IMSS, ISSSTE o ninguna afiliación?','<p><strong>Sí.</strong> Nadie puede ser rechazado por su afiliación, su procedencia o la falta de convenio. Toda persona que llega con una urgencia pasa a valoración.</p>','Sí lo atendemos. Pase a valoración; su afiliación no es motivo para rechazarlo.',L+'arts. 4, 10 y 13','','derechohabiente seguro popular rechazo'],
+['urg','¿Tengo que pagar o firmar un pagaré?','<p><strong>No.</strong> La atención es gratuita y no puede condicionarse a un pago. Las instituciones se compensan entre ellas después.</p>','No se le cobra ni firma ningún pagaré. Las instituciones arreglan el costo entre ellas.',L+'arts. 13 y 20 a 22. '+C,'','costo cobro dinero gratis cuota'],
+['urg','¿Qué se considera una urgencia?','<p>Lo decide el personal clínico en el triage. Entre los ejemplos oficiales están el <strong>infarto, el evento cerebrovascular, la hemorragia, el trauma grave y la emergencia del embarazo</strong>.</p>','Primero lo valora el personal clínico, y ellos determinan qué atención necesita.',L+'art. 10. '+C,'','emergencia accidente golpe sangrado'],
+['urg','¿Y si en el triage resulta que no es urgencia?','<p>Se valora de todos modos. Si no requiere atención inmediata, se le explica el resultado y se le orienta a consulta en su unidad o, desde el 4 de enero, en un consultorio del SUS, sin cita.</p>','Ya lo valoramos y no es una urgencia. Puede ir a consulta en su unidad o en un consultorio del SUS, sin cita.',L+'arts. 9 y 10. '+C,'','gripa tos leve'],
+['urg','¿Me van a mandar al hospital que me toca?','<p><strong>No por su afiliación.</strong> La persona permanece en el hospital donde ingresó hasta su alta médica. El traslado procede cuando la unidad no tiene la capacidad que el caso necesita.</p>','Se queda aquí hasta su alta. Solo lo trasladamos si necesita algo que aquí no tenemos.',L+'arts. 10 y 13. '+C,'','traslado trasladar ambulancia cambiar'],
+['urg','¿Qué pasa si este hospital no tiene lo que necesito?','<p>El hospital <strong>estabiliza a la persona y gestiona su traslado</strong> a una unidad que pueda resolver el caso y tenga lugar. No basta con entregarle una hoja y enviarla por su cuenta.</p>','Lo estabilizamos y nosotros buscamos el hospital que pueda atenderlo. Usted no tiene que hacer el trámite.',L+'arts. 10, 12 y 13','','traslado referencia capacidad'],
+['urg','¿Me piden la credencial para entrar a Urgencias?','<p>Las reglas de urgencias no la mencionan como requisito. <strong>Primero se atiende</strong> y el registro se completa después. Si no hay credencial ni CURP, la atención se registra de todos modos.</p>','Primero lo atendemos. Los datos los completamos después.',L+'arts. 10, 14 y 23','','identificación ine curp papeles documentos'],
+['urg','Estoy embarazada. ¿Dónde me atienden?','<p><strong>Emergencia del embarazo:</strong> en cualquier hospital de la red, sin cita y sin importar la afiliación.</p><p><strong>Embarazo de alto riesgo:</strong> se refiere a la unidad con mayor capacidad que esté disponible y más cerca.</p>','Si es una emergencia, pase de inmediato. Si su embarazo es de alto riesgo, le ayudamos con la referencia.',L+'arts. 9 y 10. '+D+'transitorio tercero','','parto obstétrica ginecología bebé'],
+['urg','¿Qué hago ante un posible infarto o ataque cerebral?','<p><strong>Llame al 911 o acuda al hospital más cercano.</strong> Código Infarto y Código Cerebro son de acceso inmediato, sin cita, en la red del SUS.</p>','Es una emergencia: pase de inmediato, sin importar su afiliación.',L+'arts. 9 y 10. '+C,'','corazón derrame embolia evc hemodinamia'],
+
+['con','¿Dónde están los consultorios del SUS en Reynosa?','<p>Por ahora son dos, desde el <strong>4 de enero de 2027</strong>:</p><p><strong>UMF 33 Ciudad Reynosa</strong> (C.P. 88620) y <strong>UMF 40 Jarachina</strong> (C.P. 88730), de lunes a domingo, de 8:00 a 20:00 h.</p><p>En el país abrirán más cada semana de enero. Revise sus.gob.mx antes de orientar.</p>','Están en la UMF 33 y en la UMF 40 Jarachina, todos los días de 8 de la mañana a 8 de la noche, desde el 4 de enero.','sus.gob.mx, consultado el 31/12/2026. '+C,'','dirección ubicación horario clínica'],
+['con','¿Necesito cita para el consultorio del SUS?','<p><strong>No.</strong> Se acude sin cita, con cualquier afiliación. La consulta y sus medicamentos son gratuitos.</p>','No necesita cita. Puede ir directamente, tenga IMSS, ISSSTE o IMSS-Bienestar.',L+'art. 9. '+C,'','agendar turno'],
+['con','¿Qué atienden en los consultorios del SUS?','<p><strong>Padecimientos comunes:</strong> gripa, tos, diarrea, infección urinaria, fiebre, conjuntivitis, alergias, dolor leve o moderado y heridas leves.</p><p><strong>Seguimiento:</strong> diabetes e hipertensión controladas, colesterol, sobrepeso y embarazo de bajo riesgo.</p><p><strong>Prevención:</strong> control de niño sano, pruebas rápidas, salud mental, bucal, sexual y reproductiva.</p>','Atienden enfermedades comunes, control de diabetes e hipertensión, y prevención.',C,'','gripe presión azúcar niño'],
+['con','¿Este hospital es un consultorio del SUS?','<p><strong>No.</strong> Los que inician en Reynosa son las UMF 33 y 40. En el hospital, toda persona con una urgencia recibe atención; la consulta de especialidad sigue con cita o referencia.</p>','El consultorio del SUS está en la UMF 33 y en la 40. Aquí atendemos urgencias y pacientes con cita o referencia.','sus.gob.mx, consultado el 31/12/2026. '+L+'art. 9','','hospital general consulta externa'],
+['con','Tengo IMSS. ¿Puedo pedir aquí consulta de especialidad?','<p><strong>Todavía no de forma directa.</strong> La consulta de especialidad no aparece en la lista general de la primera etapa, y a los servicios de segundo nivel se llega por referencia.</p>','Para especialidad necesita una referencia. Pídala en su unidad.',D+'transitorio tercero. '+L+'arts. 9 y 16','','especialista cardiólogo traumatólogo cita referencia'],
+
+['rec','¿Surten aquí una receta de otra institución o de un médico particular?','<p><strong>No.</strong> La Farmacia del hospital no surte recetas externas.</p><p>Si la persona se siente mal, o se quedó sin un medicamento que no debe suspender, pasa a triage y se atiende según la urgencia.</p>','Aquí no surtimos recetas externas. Si se siente mal o se quedó sin un medicamento que no debe suspender, dígame y pasa a triage.','','','farmacia medicina medicamento surtir externa'],
+['rec','¿Dónde surto la receta del consultorio del SUS?','<p><strong>En el mismo consultorio.</strong> Cuentan con sus medicamentos, gratuitos, para los padecimientos que atienden.</p>','Sus medicamentos se los dan en el mismo consultorio, sin costo.',C,'','farmacia medicina umf'],
+
+['est','¿Puedo hacerme aquí o en otra institución un estudio por el SUS?','<p><strong>Desde el 1 de julio de 2027.</strong> En esa etapa entran laboratorio, tomografía, resonancia, ultrasonido y estudios con contraste, de manera paulatina. Antes de esa fecha, cada institución sigue con su vía habitual.</p>','Los estudios entran al Servicio Universal hasta julio. Por ahora, tramítelo en su institución.',D+'transitorio tercero. '+C,'','tac laboratorio análisis sangre rayos imagen ultrasonido'],
+['est','¿Qué pasa si en una urgencia necesito tomografía o resonancia?','<p>El hospital no cuenta con esos equipos. Si el caso lo requiere, <strong>se estabiliza y se gestiona el traslado</strong> a una unidad con capacidad, para la atención completa y no solo para el estudio.</p>','Si necesita ese estudio por su urgencia, nosotros gestionamos el traslado.',L+'arts. 10 y 13','','tac rm cabeza código cerebro'],
+['est','Soy paciente del hospital y necesito una tomografía programada. ¿Qué sigue?','<p>Se continúa con la vía actual: referencia a otra unidad de IMSS-Bienestar o un convenio vigente. El decreto mantiene los convenios de intercambio que ya operan.</p>','Su médico y el área de Referencia le indican a qué unidad va y cuándo.',D+'transitorio séptimo','','tac rm cita referencia convenio'],
+
+['tra','Me cambió la afiliación. ¿Pierdo mi tratamiento?','<p><strong>No, en estas enfermedades:</strong> cáncer, VIH, trasplante, hemofilia e insuficiencia renal crónica. Puede continuar donde lo inició <strong>al menos un año</strong>, sin plazo de espera y con posibilidad de prórroga.</p>','No pierde su tratamiento. Puede seguir donde está por lo menos un año.',L+'art. 9. '+C,'','hemodiálisis diálisis quimioterapia antirretroviral trabajo perdí'],
+['tra','¿Puedo cambiarme a la institución que ahora me corresponde?','<p><strong>Sí.</strong> La persona elige: seguir donde inició o cambiarse a su nueva institución, por ejemplo si se mudó o le queda más cerca.</p>','Usted decide si continúa aquí o se cambia a su nueva institución.',C,'','mudanza elegir'],
+['tra','Me dializo en otra institución. ¿Puedo pasarme a este hospital?','<p>La continuidad protege el tratamiento en el lugar <strong>donde se inició</strong>. Un ingreso nuevo se gestiona por referencia, según la disponibilidad. Si hay una urgencia, se atiende de inmediato.</p>','Su lugar está garantizado donde ya se atiende. Para un cambio, su institución debe gestionar la referencia.',L+'arts. 9, 11 y 16','','hemodiálisis riñón renal'],
+
+['vac','¿Dónde me puedo vacunar?','<p>En cualquier <strong>centro de salud o unidad de medicina familiar</strong> del IMSS, ISSSTE o IMSS-Bienestar, sin importar la afiliación. Aplica a las vacunas del programa nacional, para todas las edades.</p><p>Las sedes están en dondemevacuno.salud.gob.mx.</p>','Puede vacunarse en cualquier centro de salud o unidad de medicina familiar, sin importar su afiliación.',D+'transitorio tercero. '+C,'','influenza niños cartilla covid'],
+['vac','¿Me dan un comprobante de la vacuna?','<p>Inicia un registro nominal para contar con un <strong>certificado electrónico</strong>. La Cartilla de Vacunación sigue siendo necesaria.</p>','Traiga su cartilla. También quedará registrada en el sistema.',C,'','certificado cartilla'],
+
+['cre','¿Es obligatoria la Credencial de Salud?','<p>Es la identificación prevista para usar el SUS y va ligada a la CURP. Si la persona no la tiene, la unidad hace un <strong>registro asistido</strong>.</p><p>Un transitorio la llama “indispensable”, impresa o en proceso, mientras que el artículo 14 prevé atender con registro asistido. El detalle de ese registro queda para un documento que debía publicarse a más tardar el 31/12/2026.</p>','Conviene que la tramite. Si aún no la tiene, le ayudamos con su registro.',L+'art. 14 y transitorio sexto','','curp requisito tarjeta'],
+['cre','¿Quién puede tramitarla y dónde?','<p><strong>Cualquier persona.</strong> Se tramita sin costo en los módulos de la Secretaría de Bienestar. El registro avanza por calendario: confirme la fecha en gob.mx/bienestar antes de ir.</p><p>Documentos que se han pedido: identificación oficial con foto, CURP, comprobante de domicilio y teléfono.</p>','La puede tramitar cualquier persona, gratis, en los módulos de Bienestar. Revise antes la fecha en gob.mx/bienestar.','Documentos: prensa nacional, 2026','','módulo registro requisitos bienestar'],
+['cre','¿Y si no traigo CURP ni identificación?','<p>La urgencia se atiende. Cuando no es posible consultar la derechohabiencia por falta de credencial o CURP, <strong>el hospital registra la atención</strong> y la compensación se resuelve después.</p>','No se preocupe por eso ahora. Primero lo atendemos.',L+'arts. 13 y 23','','documentos extranjero migrante desconocido'],
+['cre','¿Quién puede ver mi expediente?','<p>Solo personal de salud <strong>autorizado</strong>. Las instituciones intercambian la información cifrada y no hay una base clínica única.</p>','Solo lo consulta el personal autorizado que lo atiende.',D+'art. 8. '+L+'arts. 27 y 28','','datos privacidad confidencial electrónico'],
+
+['der','¿Qué es el Servicio Universal de Salud?','<p>Es la forma en que el IMSS, el ISSSTE, IMSS-Bienestar y otras instituciones públicas se coordinan para dar <strong>ciertos servicios a cualquier persona</strong>, sin importar su afiliación. Avanza por etapas.</p>','Es un acuerdo entre las instituciones públicas para atenderlo sin importar su afiliación, empezando por las urgencias.',D+'arts. 1, 2 y 6','','sus significa'],
+['der','¿Ya puedo ir a cualquier hospital para cualquier cosa?','<p><strong>Todavía no.</strong> Aplica a los servicios de la etapa vigente. Urgencias, vacunas y consultorios del SUS son sin cita; lo programado requiere cita o referencia.</p>','Por ahora aplica a urgencias, vacunas, consultorios del SUS y algunos tratamientos. Lo demás será por etapas.',L+'art. 9. '+D+'transitorio tercero','','cirugía operación'],
+['der','¿Voy a perder mi IMSS o mi ISSSTE?','<p><strong>No.</strong> Las instituciones siguen dando sus servicios y conservan sus funciones. El SUS agrega opciones de atención.</p>','No pierde nada. Su institución lo sigue atendiendo igual.',D+'transitorios tercero y octavo','','desaparece afiliación pensión'],
+['der','¿Participa Tamaulipas?','<p><strong>Sí.</strong> Es una de las 24 entidades de la primera etapa.</p>','Sí, Tamaulipas participa desde el 1 de enero.',C,'','estado nuevo león texas'],
+['der','¿Está incluido PEMEX?','<p><strong>Todavía no.</strong> Falta que la federación defina su incorporación.</p><p>Si una persona de PEMEX llega con una urgencia, pasa a triage como cualquier otra.</p>','PEMEX todavía no está incluido; falta que la federación lo defina. Si es una urgencia, pase a valoración.',L+'art. 13 y transitorio segundo','','petróleos derechohabiente'],
+['der','¿Qué hago si un hospital no me quiere recibir?','<p>Si hay peligro, llame al <strong>911</strong>. Para reportar el rechazo, llame al <strong>079</strong>: desde ahí se comunican con el hospital.</p>','Puede llamar al 079. Si es una emergencia, al 911.','Secretaría de Salud, comunicado del 30/12/2026','','queja rechazo denuncia reportar'],
+
+['per','Vigilancia: ¿a quién dejo pasar a Urgencias?','<p><strong>A toda persona que diga tener una urgencia.</strong> Pasa a triage y el personal clínico decide. No se le pide afiliación, credencial ni dinero para entrar, y nunca se le dice que vaya “al hospital que le toca”.</p>','Pase por aquí, enseguida lo valoran.',L+'arts. 4, 10 y 13. '+C,'','guardia seguridad puerta entrada'],
+['per','Admisión: ¿qué registro de una persona de otra institución?','<p>La Credencial de Salud o la CURP, la institución a la que pertenece y cada atención que recibe. Con ese registro se compensan las instituciones.</p><p>Si no hay credencial, registro asistido. Si no hay CURP, se registra la atención de todos modos. <strong>El formato oficial sigue pendiente.</strong></p>','Le voy a pedir unos datos; esto no retrasa su atención.',L+'arts. 14, 22 y 23','','datos formato registro captura'],
+['per','¿Quién gestiona un traslado?','<p><strong>El hospital,</strong> por medio de Referencia. El trámite no se pasa al paciente ni a su familia.</p><p>En lo programado, se confirma el lugar en la unidad receptora antes de enviar. En la vía inmediata por riesgo no se exige esa verificación previa.</p>','Nosotros hacemos el trámite con el otro hospital.',L+'arts. 11, 12 y 16','','referencia contrarreferencia enlace ambulancia'],
+['per','¿Qué hago si el paciente no acepta la contrarreferencia?','<p>Se le explican las razones clínicas y las alternativas, y se anota. La negativa <strong>no es por sí misma motivo de alta forzosa</strong> ni de suspender la atención.</p>','Le explico por qué se recomienda y qué opciones tiene.',L+'art. 16','','negarse alta voluntaria'],
+['per','¿Hay reglas que todavía no se conocen?','<p><strong>Sí, faltan reglas nacionales.</strong> Por ahora solo se sabe lo publicado en el Diario Oficial: el decreto del 17 de abril y los lineamientos del 11 de diciembre de 2026.</p>','','Diario Oficial de la Federación','','falta pendiente nacional']
+];
+const $=i=>document.getElementById(i),n=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),plano=h=>h.replace(/<\/p>/g,'\n').replace(/<[^>]+>/g,'').trim();
+const ix=P.map(p=>n(p[0]+' '+T.find(t=>t[0]===p[0])[1]+' '+plano(p[1]+' '+p[2]+' '+p[3]+' '+p[6])));
+let cat='urg',q='';
+try{const g=localStorage.getItem('sus-tema');if(g==='*'||T.some(t=>t[0]===g))cat=g}catch(e){}
+$('temas').innerHTML=T.map(t=>`<button type="button" id="t-${t[0]}" data-c="${t[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${t[2]}</svg>${t[1]}</button>`).join('');
+const pinta=()=>{
+  const w=n(q).split(/\s+/).filter(x=>x.length>1),s=P.map((p,i)=>i).filter(i=>w.length?w.every(x=>ix[i].includes(x)):cat==='*'||P[i][0]===cat);
+  const nom=w.length?(s.length===1?'1 respuesta':s.length+' respuestas'):cat==='*'?'Todas las preguntas':T.find(t=>t[0]===cat)[1];
+  $('tit').textContent=nom;
+  $('todas').textContent=w.length?'Borrar búsqueda':cat==='*'?'Ver solo Urgencias':`Ver las ${P.length} preguntas`;
+  document.querySelectorAll('#temas button').forEach(b=>b.setAttribute('aria-pressed',!w.length&&b.dataset.c===cat));
+  $('lista').innerHTML=s.map((i,k)=>{const p=P[i];return `<details${k===0?' open':''}><summary>${p[1]}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="r"><div>${p[5]?`<span class="sello">${p[5]}</span>`:''}${p[2]}</div>${p[3]?`<div class="dig"><b>Para decirle al usuario</b>${p[3]}</div>`:''}<div class="pie"><button type="button" data-i="${i}">Copiar respuesta</button>${p[4]?`<span>Fuente: ${p[4]}</span>`:''}</div></div></details>`}).join('')||'<p class="vacio">No hay una respuesta con esas palabras. Pruebe con otra, como “receta” o “traslado”, o consulte a su jefatura antes de responder.</p>';
+};
+$('q').addEventListener('input',e=>{q=e.target.value;pinta()});
+const pon=c=>{cat=c;q='';$('q').value='';try{localStorage.setItem('sus-tema',c)}catch(e){}pinta()};
+$('temas').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pon(b.dataset.c);$('tit').scrollIntoView({block:'start'})}});
+$('todas').addEventListener('click',()=>q?pon(cat):pon(cat==='*'?'urg':'*'));
+$('lista').addEventListener('click',async e=>{const b=e.target.closest('button[data-i]');if(!b)return;const p=P[b.dataset.i];
+  const t=`*${p[1]}*\n${p[5]?'('+p[5]+')\n':''}${plano(p[2])}${p[4]?'\nFuente: '+p[4]:''}`;
+  try{await navigator.clipboard.writeText(t);b.textContent='Copiada'}catch(x){b.textContent='No se pudo copiar'}
+  setTimeout(()=>b.textContent='Copiar respuesta',1800)});
+const hoy=new Date();hoy.setHours(0,0,0,0);
+document.querySelectorAll('[data-d]').forEach(i=>{const[a,m,d]=i.dataset.d.split('-').map(Number),k=Math.round((new Date(a,m-1,d)-hoy)/864e5);i.textContent=k<=0?'Ya inició':k===1?'Inicia mañana':`Faltan ${k} días`});
+const ini=d=>{if(d&&typeof d.q==='string'){q=d.q;$('q').value=q;if(d.cat==='*'||T.some(t=>t[0]===d.cat))cat=d.cat}pinta()};
+const h=window.claude?.hot;h?.snapshot?.(()=>({q,cat}));
+if(h?.ready)h.ready(ini);else ini(h?.data);
+}
+</script>
+</body>
+</html>
